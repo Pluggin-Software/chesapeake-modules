@@ -109,6 +109,23 @@
                     "requires": []
                 }
             ]
+        },
+        {
+            "name": "Chat",
+            "title": "Chat",
+            "description": "Rooms, direct messages and small groups for your site, with search, attachments, reactions and threads. Message text is stored encrypted.",
+            "author": "Kevin Bruce",
+            "repository": "Pluggin-Software/chat",
+            "thumbnail": null,
+            "versions": [
+                {
+                    "version": "1.1.0",
+                    "tag": "v1.1.0",
+                    "sha256": "2a4ae7c8cc323bcce1f9c6ebc9c05fd893b6c1f12db47b0abf56dc21dd96719f",
+                    "core": "2.102.0",
+                    "requires": []
+                }
+            ]
         }
     ]
 }
