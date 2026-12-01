@@ -7,7 +7,7 @@
             "description": "Build contact forms for your site's pages and read every message in one inbox, with spam set aside for you to judge.",
             "author": "Kevin Bruce",
             "repository": "Pluggin-Software/contactform",
-            "thumbnail": null,
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/ContactForm.png",
             "versions": [
                 {
                     "version": "1.0.9",
@@ -24,7 +24,7 @@
             "description": "Let people ask for help from a page or the dashboard, and give your agents one queue to claim, answer, hand off and resolve each ticket.",
             "author": "Kevin Bruce",
             "repository": "Pluggin-Software/helpdesk",
-            "thumbnail": null,
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/Helpdesk.png",
             "versions": [
                 {
                     "version": "2.2.11",
@@ -41,7 +41,7 @@
             "description": "Show a body of work on a page, grouped into categories, each piece with its picture and an optional link out.",
             "author": "Kevin Bruce",
             "repository": "Pluggin-Software/portfoliosite",
-            "thumbnail": null,
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/PortfolioSite.png",
             "versions": [
                 {
                     "version": "1.7.2",
@@ -58,7 +58,7 @@
             "description": "A resume page built from a profile and its entries, imported from a LinkedIn data export and edited by hand.",
             "author": "Kevin Bruce",
             "repository": "Pluggin-Software/resume",
-            "thumbnail": null,
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/Resume.png",
             "versions": [
                 {
                     "version": "1.1.2",
@@ -75,7 +75,7 @@
             "description": "A dashboard widget that shows your day at a glance: your meetings and bookings, when you're busy, and how long until your next thing.",
             "author": "Kevin Bruce",
             "repository": "Pluggin-Software/today",
-            "thumbnail": null,
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/Today.png",
             "versions": [
                 {
                     "version": "1.0.4",
@@ -92,7 +92,7 @@
             "description": "Jot down what you just did in a few seconds, and find it again later. Only you can see it.",
             "author": "Kevin Bruce",
             "repository": "Pluggin-Software/worklog",
-            "thumbnail": null,
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/WorkLog.png",
             "versions": [
                 {
                     "version": "1.1.1",
@@ -116,7 +116,7 @@
             "description": "Rooms, direct messages and small groups for your site, with search, attachments, reactions and threads. Message text is stored encrypted.",
             "author": "Kevin Bruce",
             "repository": "Pluggin-Software/chat",
-            "thumbnail": null,
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/Chat.png",
             "versions": [
                 {
                     "version": "1.1.0",
@@ -133,7 +133,7 @@
             "description": "Hot-desk booking on a floor plan: pick a desk on the week grid, mark an off-site day, and see who else is in, with holidays and usage reports.",
             "author": "Kevin Bruce",
             "repository": "Pluggin-Software/deskreservations",
-            "thumbnail": null,
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/DeskReservations.png",
             "versions": [
                 {
                     "version": "1.16.1",

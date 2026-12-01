@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chesapeake module card</title>
+<link rel="stylesheet" href="file:///Users/kevin/Desktop/mdseagrant.org/claude/web/assets/fonts/familjen-plexmono.css">
+<link rel="stylesheet" href="file:///Users/kevin/Desktop/mdseagrant.org/claude/web/core/assets/vendor/fontawesome-free/css/all.min.css">
+<style>
+  :root {
+    --shoal: #CFE6EC;      /* shallow water tint on a chart */
+    --channel: #A9D0DC;    /* deeper water band */
+    --ink: #0B2E3C;        /* chart ink */
+    --contour: #3E7A8C;    /* depth contour line */
+    --magenta: #B0287A;    /* chart magenta: buoys, lights */
+    --paper: #F7FBFC;      /* the buoy disc */
+  }
+  * { margin: 0; box-sizing: border-box; }
+  html, body { width: 1280px; height: 720px; overflow: hidden; background: var(--shoal); }
+  .card { position: relative; width: 1280px; height: 720px; color: var(--ink); font-family: 'Familjen Grotesk', sans-serif; }
+  svg.chart { position: absolute; inset: 0; }
+  .label { position: absolute; left: 96px; bottom: 112px; max-width: 760px; }
+  .eyebrow { font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 30px; letter-spacing: .14em; text-transform: uppercase; color: var(--magenta); margin-bottom: 18px; }
+  .name { font-weight: 700; font-size: 112px; line-height: .98; letter-spacing: -.02em; }
+  .buoy { position: absolute; right: 150px; top: 50%; transform: translateY(-50%); width: 300px; height: 300px; border-radius: 50%;
+          background: var(--paper); border: 14px solid var(--magenta); display: flex; align-items: center; justify-content: center;
+          box-shadow: 0 0 0 10px var(--paper), 0 0 0 12px rgba(11,46,60,.25); }
+  .buoy i { font-size: 128px; color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="card">
+  <svg class="chart" width="1280" height="720" viewBox="0 0 1280 720" aria-hidden="true"></svg>
+  <div class="label">
+    <div class="eyebrow">Chesapeake module</div>
+    <div class="name" id="name"></div>
+  </div>
+  <div class="buoy"><i id="icon" class="fa-solid"></i></div>
+</div>
+<script>
+  const q = new URLSearchParams(location.search);
+  const name = q.get('name') || 'Module';
+  document.getElementById('name').textContent = name;
+  document.getElementById('icon').classList.add('fa-' + (q.get('icon') || 'puzzle-piece'));
+
+  // A seeded random, so each module's chart is its own and the same every render.
+  let seed = [...name].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 2166136261);
+  const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
+
+  const svg = document.querySelector('svg.chart');
+  const NS = 'http://www.w3.org/2000/svg';
+  const add = (tag, attrs) => { const el = document.createElementNS(NS, tag); for (const k in attrs) el.setAttribute(k, attrs[k]); svg.appendChild(el); return el; };
+
+  // A deep channel band behind everything, its line varying per module.
+  const cy = 120 + rnd() * 160;
+  const ph = rnd() * 6.28, ph2 = rnd() * 6.28;
+  let band = `M0 ${cy}`;
+  for (let x = 0; x <= 1280; x += 10) band += ` L${x} ${(cy + Math.sin(x / 230 + ph) * 38 + Math.sin(x / 97 + ph2) * 12).toFixed(1)}`;
+  band += ' L1280 0 L0 0 Z';
+  add('path', { d: band, fill: 'var(--channel)' });
+
+  // Depth contours: irregular rings around a shoal, as on a chart.
+  const ox = 820 + rnd() * 260, oy = 380 + rnd() * 200;
+  const waves = Array.from({ length: 4 }, (_, i) => ({ a: 0.05 + rnd() * 0.08, f: i + 2, p: rnd() * 6.28 }));
+  for (let k = 1; k <= 9; k++) {
+    const base = 70 * k;
+    let d = '';
+    for (let t = 0; t <= 360; t += 4) {
+      const th = t * Math.PI / 180;
+      const r = base * (1 + waves.reduce((s, w) => s + w.a * Math.sin(w.f * th + w.p), 0));
+      const x = ox + r * Math.cos(th) * 1.35, y = oy + r * Math.sin(th);
+      d += (t ? ' L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+    }
+    add('path', { d: d + ' Z', fill: 'none', stroke: 'var(--contour)', 'stroke-width': k % 3 === 0 ? 2.4 : 1.2,
+                  'stroke-dasharray': k % 3 === 0 ? 'none' : '10 7', opacity: 0.55 });
+  }
+
+  // Soundings: depths in feet, small italic mono, away from the label.
+  const placed = [];
+  for (let i = 0; i < 40 && placed.length < 11; i++) {
+    const x = 60 + rnd() * 1160, y = 50 + rnd() * 380;
+    if (x > 860 && y > 120) continue;
+    if (x < 780 && y > 300) continue;
+    if (placed.some(([px, py]) => Math.hypot(px - x, py - y) < 120)) continue;
+    placed.push([x, y]);
+    const t = add('text', { x, y, 'font-family': 'IBM Plex Mono', 'font-style': 'italic', 'font-size': 26, fill: 'var(--ink)', opacity: 0.38 });
+    t.textContent = String(2 + Math.floor(rnd() * 34));
+  }
+</script>
+</body>
+</html>
