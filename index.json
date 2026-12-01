@@ -126,6 +126,23 @@
                     "requires": []
                 }
             ]
+        },
+        {
+            "name": "DeskReservations",
+            "title": "Desk Reservations",
+            "description": "Hot-desk booking on a floor plan: pick a desk on the week grid, mark an off-site day, and see who else is in, with holidays and usage reports.",
+            "author": "Kevin Bruce",
+            "repository": "Pluggin-Software/deskreservations",
+            "thumbnail": null,
+            "versions": [
+                {
+                    "version": "1.16.1",
+                    "tag": "v1.16.1",
+                    "sha256": "9afbdebfda9430f0250a0d90b410ce880fef74519c866601eabf99ec407111f9",
+                    "core": "2.99.10",
+                    "requires": []
+                }
+            ]
         }
     ]
 }
