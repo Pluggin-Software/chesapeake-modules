@@ -160,6 +160,23 @@
                     "requires": []
                 }
             ]
+        },
+        {
+            "name": "AssetManager",
+            "title": "Asset Manager",
+            "description": "Borrow and return shared equipment, vehicles and rooms, and keep their logs up to date.",
+            "author": "Kevin Bruce",
+            "repository": "Pluggin-Software/assetmanager",
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/AssetManager.png",
+            "versions": [
+                {
+                    "version": "1.13.7",
+                    "tag": "v1.13.7",
+                    "sha256": "e7d5808192a52838528949c9cf180b14b76deda97991ba29d37fadb8e64cb500",
+                    "core": "2.99.0",
+                    "requires": []
+                }
+            ]
         }
     ]
 }
