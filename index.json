@@ -208,6 +208,23 @@
                     "requires": []
                 }
             ]
+        },
+        {
+            "name": "Shop",
+            "title": "Shop",
+            "description": "Sell artwork online: one piece in as many product forms as you like, each with its own price and stock, paid for through PayPal or Venmo.",
+            "author": "Kevin Bruce",
+            "repository": "Pluggin-Software/shop",
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/Shop.png",
+            "versions": [
+                {
+                    "version": "2.11.4",
+                    "tag": "v2.11.4",
+                    "sha256": "380033c6c479b7e23cadf3cb1161b946803d3da16980b710a8185762810da0b4",
+                    "core": "2.99.0",
+                    "requires": []
+                }
+            ]
         }
     ]
 }
