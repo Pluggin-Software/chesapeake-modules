@@ -135,30 +135,6 @@
             ]
         },
         {
-            "name": "DeskReservations",
-            "title": "Desk Reservations",
-            "description": "Replaced by Spaces, which books desks and rooms. Install Spaces and use its Bring in desks and rooms screen.",
-            "author": "Kevin Bruce",
-            "repository": "Pluggin-Software/deskreservations",
-            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/DeskReservations.png",
-            "versions": [
-                {
-                    "version": "1.16.2",
-                    "tag": "v1.16.2",
-                    "sha256": "d8e8e52fc373e65029837468448e93f373000ee9061b87ea59a6f4b90b09d67c",
-                    "core": "2.99.10",
-                    "requires": []
-                },
-                {
-                    "version": "1.16.1",
-                    "tag": "v1.16.1",
-                    "sha256": "9afbdebfda9430f0250a0d90b410ce880fef74519c866601eabf99ec407111f9",
-                    "core": "2.99.10",
-                    "requires": []
-                }
-            ]
-        },
-        {
             "name": "KnowledgeRepo",
             "title": "Knowledge Repo",
             "description": "A shared article shelf with folders, search, revisions, file import, and sharing with people outside the site.",
