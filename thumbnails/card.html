@@ -31,7 +31,7 @@
 <div class="card">
   <svg class="chart" width="1280" height="720" viewBox="0 0 1280 720" aria-hidden="true"></svg>
   <div class="label">
-    <div class="eyebrow">Chesapeake module</div>
+    <div class="eyebrow" id="eyebrow">Chesapeake module</div>
     <div class="name" id="name"></div>
   </div>
   <div class="buoy"><i id="icon" class="fa-solid"></i></div>
@@ -39,6 +39,8 @@
 <script>
   const q = new URLSearchParams(location.search);
   const name = q.get('name') || 'Module';
+  // kind=integration: a connector package (module.json type "integration")
+  if (q.get('kind') === 'integration') { document.getElementById('eyebrow').textContent = 'Chesapeake integration'; }
   document.getElementById('name').textContent = name;
   document.getElementById('icon').classList.add('fa-' + (q.get('icon') || 'puzzle-piece'));
 

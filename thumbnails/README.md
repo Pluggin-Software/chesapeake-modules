@@ -5,7 +5,7 @@ One 1280×720 PNG per module, shown on a site's Add Module card (drawn 16:9, cro
 
 They are drawn from `card.html`: a fragment of a nautical chart (depth contours and soundings, chart magenta for the buoy), the module's Font Awesome Free icon and its name. Each module's chart comes from its name, so a re-render gives the same picture.
 
-To make one, open `card.html?name=Module%20Title&icon=fa-icon-name` in Chrome at 1280×720, or headless:
+To make one, open `card.html?name=Module%20Title&icon=fa-icon-name` (add `&kind=integration` for a connector, which reads "Chesapeake integration") in Chrome at 1280×720, or headless:
 
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --allow-file-access-from-files \
       --virtual-time-budget=3000 --window-size=1280,720 --screenshot=Name.png "file://$PWD/card.html?name=Title&icon=chair"
