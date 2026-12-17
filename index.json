@@ -208,6 +208,24 @@
                     "requires": []
                 }
             ]
+        },
+        {
+            "name": "Stripe",
+            "title": "Stripe",
+            "type": "integration",
+            "description": "Take card payments and subscriptions through Stripe: the connection other modules use.",
+            "author": "Kevin Bruce",
+            "repository": "Pluggin-Software/stripe",
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/Stripe.png",
+            "versions": [
+                {
+                    "version": "1.0.0",
+                    "tag": "v1.0.0",
+                    "sha256": "a17d079f2265298c5ebeac7ea9c7dae9203195c17f04051313c3e99c8f36e6b7",
+                    "core": "2.109.0",
+                    "requires": []
+                }
+            ]
         }
     ]
 }
