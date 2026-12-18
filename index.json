@@ -219,6 +219,13 @@
             "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/Stripe.png",
             "versions": [
                 {
+                    "version": "1.0.2",
+                    "tag": "v1.0.2",
+                    "sha256": "82eafd2f9b3dd27fbf3db968b9c1d23528e96b6926672f5614bb1b2e6bca4aae",
+                    "core": "2.109.0",
+                    "requires": []
+                },
+                {
                     "version": "1.0.1",
                     "tag": "v1.0.1",
                     "sha256": "07efcca1ccd0f640bc4fb2d8e5e5be808fc6253ecc410e1b66728f4c08a8689c",
