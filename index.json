@@ -233,6 +233,24 @@
                     "requires": []
                 }
             ]
+        },
+        {
+            "name": "Drupal",
+            "title": "Drupal",
+            "type": "integration",
+            "description": "Read and manage accounts on a Drupal site through its JSON:API: the connection other modules use.",
+            "author": "Kevin Bruce",
+            "repository": "Pluggin-Software/drupal",
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/Drupal.png",
+            "versions": [
+                {
+                    "version": "1.0.0",
+                    "tag": "v1.0.0",
+                    "sha256": "1fa36504861b9a7656538b63043cedd0a6b567d2c7e29c2672800db01ca48847",
+                    "core": "2.113.0",
+                    "requires": []
+                }
+            ]
         }
     ]
 }
