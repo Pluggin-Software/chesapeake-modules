@@ -126,6 +126,13 @@
             "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/Chat.png",
             "versions": [
                 {
+                    "version": "1.2.0",
+                    "tag": "v1.2.0",
+                    "sha256": "4025331e81dffe3702e5a4b8dc86d2d128dd0733acd67377a403e5f3fc315807",
+                    "core": "2.102.0",
+                    "requires": []
+                },
+                {
                     "version": "1.1.0",
                     "tag": "v1.1.0",
                     "sha256": "2a4ae7c8cc323bcce1f9c6ebc9c05fd893b6c1f12db47b0abf56dc21dd96719f",
