@@ -249,6 +249,24 @@
             ]
         },
         {
+            "name": "Box",
+            "title": "Box",
+            "type": "integration",
+            "description": "Manage folders, collaborators and files in Box through a JWT service account: the connection other modules use.",
+            "author": "Kevin Bruce",
+            "repository": "Pluggin-Software/box",
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/Box.png",
+            "versions": [
+                {
+                    "version": "1.0.0",
+                    "tag": "v1.0.0",
+                    "sha256": "bdd5ce04d62032c284ebfdf0ab282713c6ee9dd61c8e6dcce1c8d465edb09bc7",
+                    "core": "2.114.0",
+                    "requires": []
+                }
+            ]
+        },
+        {
             "name": "Drupal",
             "title": "Drupal",
             "type": "integration",
