@@ -36,6 +36,43 @@
             ]
         },
         {
+            "name": "Mailchimp",
+            "title": "Mailchimp",
+            "type": "integration",
+            "description": "Add and remove people on Mailchimp audiences through the Marketing API: the connection other modules use.",
+            "author": "Kevin Bruce",
+            "repository": "Pluggin-Software/mailchimp",
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/Mailchimp.png",
+            "versions": [
+                {
+                    "version": "1.0.0",
+                    "tag": "v1.0.0",
+                    "sha256": "fbeba04b5a01cfbcdaabec18e588f5ed9b47baf90de64d7a8fdcee94c76b2738",
+                    "core": "2.114.2",
+                    "requires": []
+                }
+            ]
+        },
+        {
+            "name": "MailingLists",
+            "title": "Mailing Lists",
+            "description": "A mailing-list sign-up form for any page, and the queue that sends sign-ups (from it and from other modules) to Mailchimp.",
+            "author": "Kevin Bruce",
+            "repository": "Pluggin-Software/mailinglists",
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/MailingLists.png",
+            "versions": [
+                {
+                    "version": "1.0.0",
+                    "tag": "v1.0.0",
+                    "sha256": "94c3a246ed52f7b1e59bd94a32c964b5b0e8b3248a0ddbe6d50597498aef5eb3",
+                    "core": "2.114.4",
+                    "requires": [
+                        "Mailchimp"
+                    ]
+                }
+            ]
+        },
+        {
             "name": "PortfolioSite",
             "title": "Portfolio",
             "description": "Show a body of work on a page, grouped into categories, each piece with its picture and an optional link out.",
