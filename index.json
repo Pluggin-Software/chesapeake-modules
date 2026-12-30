@@ -320,6 +320,24 @@
                     "requires": []
                 }
             ]
+        },
+        {
+            "name": "GeoApify",
+            "title": "GeoApify",
+            "type": "integration",
+            "description": "Address suggestions and geocoding through GeoApify: the connection other modules use.",
+            "author": "Kevin Bruce",
+            "repository": "Pluggin-Software/geoapify",
+            "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/GeoApify.png",
+            "versions": [
+                {
+                    "version": "1.0.0",
+                    "tag": "v1.0.0",
+                    "sha256": "d6c7b0f9325924367b47aad1b1ec74ba7eec9e02c155af880f931a437a58b7d3",
+                    "core": "2.113.0",
+                    "requires": []
+                }
+            ]
         }
     ]
 }
