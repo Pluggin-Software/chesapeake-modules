@@ -228,6 +228,15 @@
             "thumbnail": "https://raw.githubusercontent.com/Pluggin-Software/chesapeake-modules/main/thumbnails/Spaces.png",
             "versions": [
                 {
+                    "version": "1.0.1",
+                    "tag": "v1.0.1",
+                    "sha256": "78b2baf7c7b5968db0534b5ac7d209911f8bcb442c1b399de63d252ac0a87480",
+                    "core": "2.113.0",
+                    "requires": [
+                        "Google"
+                    ]
+                },
+                {
                     "version": "1.0.0",
                     "tag": "v1.0.0",
                     "sha256": "4b2e04afea1f6f743a32d8485776f1ab8a9dd11f5af2c42d3b220fbe5060365f",
